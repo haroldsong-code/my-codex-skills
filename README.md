@@ -1,6 +1,6 @@
 # My Codex Skills
 
-Mac 和 Windows 共用的 Codex Skills 安装清单。仓库不包含第三方 Skill 源码，安装时直接从原项目获取。
+Mac 和 Windows 共用的 Codex Skills 安装清单。未改动的 Skill 从原项目安装；这里也保留单独命名的自用改版，并注明来源。
 
 ## 清单
 
@@ -23,3 +23,12 @@ $skill-installer install https://github.com/mattpocock/skills/tree/main/skills/p
 安装完成后，新开一个 Codex 对话。在输入框依次输入 `$in-your-own-words`、`$reframe`、`$grilling`，确认候选中能找到相应的 Skill。`grilling` 和 `grill-me` 是上游不同的 Skill，这里记录的是 `grilling`。
 
 这些链接跟随上游 `main`，不同时间安装的内容可能不完全相同。如果需要两台电脑安装完全相同的版本，把安装链接里的 `main` 换成所需的完整 commit SHA。
+
+## 自用改版：grilling-one-by-one
+
+[查看 Skill](skills/grilling-one-by-one/SKILL.md) · [上游 MIT 许可证](skills/grilling-one-by-one/LICENSE)
+
+保留 Matt Pocock 的 `grilling` 原版；这个独立版本一次只给一题和 2–3 个可点选项，等你答完再问下一题。当前客户端没有原生选项时会先说明，不把一批题目堆到聊天里。
+
+- **Codex：**因为本仓库是私有的，先在已登录 GitHub 的电脑把仓库克隆或下载到本地。在 Codex 里请它将 `skills/grilling-one-by-one` 整个目录安装到本机的用户级 Skills 目录，不要覆盖 `grilling`。新开对话，切到 `/plan` 后选择 `$grilling-one-by-one`。
+- **WorkBuddy：**在支持本地技能包导入的版本，导入这个 Skill 文件夹或对应 ZIP。在「想一想 / Plan」里试一题；当前会话需要提供原生选择工具，实际显示取决于客户端版本和模式。
