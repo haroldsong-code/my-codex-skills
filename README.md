@@ -29,7 +29,7 @@
 6. grilling-one-by-one：使用当前仓库里的 ./skills/grilling-one-by-one/，整个文件夹一起安装，保留 SKILL.md 和 LICENSE。
 7. pm-competitor-deconstructor：使用当前仓库里的 ./skills/pm-competitor-deconstructor/，整个文件夹一起安装，保留 SKILL.md 和 references/。
 
-先确认你是 Codex 还是 WorkBuddy，再用该应用支持的用户级安装或本地导入方式。第 1–5 项从上游获取，第 6–7 项从当前目录读取，不要通过未登录的链接下载私有仓库。如果你处在云端，先停下并提示我切到本地。
+先确认你是 Codex 还是 WorkBuddy还是其他，再用该应用支持的用户级安装或本地导入方式。第 1–5 项从上游获取，第 6–7 项从当前目录读取，不要通过未登录的链接下载私有仓库。如果你处在云端，先停下并提示我切到本地。
 已安装的同名 Skill 不要覆盖，逐项说明是已存在、已安装还是未成功。grilling 和 grilling-one-by-one 应并存。安装后验证当前应用是否识别这七项；如果只能确认文件已复制，请明确说明。
 ```
 
