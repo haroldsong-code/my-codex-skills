@@ -21,57 +21,36 @@ $meeting-minutes 整理这次经销商会议。请区分已批准的决定和待
 <a id="minutes"></a>
 ## 只安装三语会议纪要
 
-以下内容粘贴到目标应用的**对话输入框**即可。仓库为私有，当前应用需要能读取此仓库，或已打开下载解压后的仓库根目录。
+将下面整段粘贴到目标应用的对话框。应用能读取此私有仓库时，无需提前下载或克隆。
 
 ```text
-请在当前应用中为我安装 meeting-minutes，优先使用当前账号或用户级安装方式。
-来源为 https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/meeting-minutes
-若已打开本地仓库，直接读取 ./skills/meeting-minutes/。
-请保留整个目录结构，包括 SKILL.md、agents/openai.yaml 和 assets/minutes.html。
-如已存在同名 Skill，先报告现有版本和来源，不要覆盖。
-安装后检查当前应用是否识别该 Skill，并确认能读取内置 HTML 模板。
-请说明实际安装到了哪个应用、哪个范围。如果只复制了文件，请明确说明。
+请在当前应用的个人技能库中安装以下 Skill，保留完整目录，已有同名项则跳过。
+meeting-minutes：https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/meeting-minutes
+请验证应用能否识别该技能并读取内置 HTML 模板，说明实际安装范围。
 ```
 
 <a id="all"></a>
 ## 安装全部 6 个
 
-**本机安装**　先登录有权限的 GitHub 账号，在仓库首页选择 **Code → Download ZIP** 并解压，或在终端克隆仓库：
-
-```sh
-git clone https://github.com/haroldsong-code/my-codex-skills.git
-```
-
-用目标应用打开能同时看到 `README.md` 和 `skills/` 的目录。将下面整段粘贴到**对话输入框**。已有部分技能也可使用，按名称跳过已安装项。
+在本机应用或云端会话中复制使用同一段指令。只想安装其中几项时，保留需要的链接即可。
 
 ```text
-请先确认当前应用和运行环境，再将下列 6 个 Skill 安装到当前电脑、当前应用的用户级全局目录。若当前是云端环境，请停止本机安装并说明原因。
+请确认当前应用和运行环境，通过以下 GitHub 目录链接安装所列 Skills。
+本机使用当前应用的用户级全局目录，云端使用当前账号的个人技能库。
 
-从上游安装以下 5 个原版：
 1. in-your-own-words：https://github.com/cursor/plugins/tree/main/pstack/skills/in-your-own-words
 2. reframe：https://github.com/cursor/plugins/tree/main/pstack/skills/reframe
 3. bro：https://github.com/cursor/plugins/tree/main/pstack/skills/bro
 4. grilling：https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling
 5. handoff：https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff
+6. meeting-minutes：https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/meeting-minutes
 
-从当前仓库安装以下完整目录，保留全部子目录及文件：
-6. ./skills/meeting-minutes/
-
-使用当前应用支持的安装或导入方式，不要只复制 SKILL.md。
-按 Skill 名称检查，跳过已存在的同名项。
-逐项报告已存在、已安装或未成功，并单独标明应用识别结果。
-如某一项安装失败，继续处理其余项，最后说明失败原因。
+使用当前应用支持的安装或导入方式，保留每个目录下的全部文件。跳过已有同名项，不覆盖。
+若某项无法安装，请继续处理其余项。逐项报告安装范围、安装结果和应用识别情况。
+如果只能复制文件或无法读取私有仓库，请明确说明。
 ```
 
-**云端安装**　若要装到云端账号，在能读取此私有仓库的云端会话中发送以下内容。本机与云端的安装结果需分别确认。
-
-```text
-请读取 https://github.com/haroldsong-code/my-codex-skills 的 README.md，
-按清单中的 5 个上游链接和 1 个仓库目录，将全部 6 个 Skill 安装到当前云端账号的个人技能库。
-保留每个技能的完整目录，跳过同名项。
-逐项验证账号中是否可用，区分已安装、已存在、仅复制文件和未成功。
-若当前环境不支持账号级安装，请说明限制，不要改装到临时目录。
-```
+**私有仓库访问**　前 5 项来自公开仓库，`meeting-minutes` 需要安装应用拥有本仓库的读取权限。若应用无法通过链接读取，可在有权限的浏览器中下载并解压仓库，再向应用提供完整的 `skills/meeting-minutes/` 目录，包括 `SKILL.md`、`agents/openai.yaml` 和 `assets/minutes.html`。
 
 <a id="catalog"></a>
 ## 技能清单
@@ -80,7 +59,7 @@ git clone https://github.com/haroldsong-code/my-codex-skills.git
 
 | Skill | 适用场景 | 来源与许可 |
 | --- | --- | --- |
-| [meeting-minutes](skills/meeting-minutes/) | 生成中英西三语会议纪要，支持离线切换和打印 | 自用版本，含[网页模板](skills/meeting-minutes/assets/minutes.html) |
+| [meeting-minutes](https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/meeting-minutes) | 生成中英西三语会议纪要，支持离线切换和打印 | 自用版本，含[网页模板](skills/meeting-minutes/assets/minutes.html) |
 
 ### 从上游安装的 5 个
 
