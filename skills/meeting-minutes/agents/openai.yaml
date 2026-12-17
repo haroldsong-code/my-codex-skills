@@ -1,0 +1,4 @@
+interface:
+  display_name: "三语会议纪要"
+  short_description: "将会议录音、转写或笔记整理为可在中英西三语间切换的离线网页纪要"
+  default_prompt: "使用 $meeting-minutes 将本次会议材料整理成可切换中文、英文和西班牙语的 HTML 纪要，并单列我的跟进事项。"

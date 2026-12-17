@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>会议纪要</title><style>
+ *{box-sizing:border-box}body{margin:0;background:#eef2f6;color:#243247;font:15px/1.75 'Microsoft YaHei',system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:28px}header{background:#142b45;color:white;padding:32px;border-radius:16px}h1{font-size:30px;line-height:1.3;margin:10px 0}h2{font-size:21px;color:#153b60;margin:0 0 16px}h3{font-size:16px;margin-bottom:5px}section{background:white;border-radius:12px;padding:24px;margin:18px 0;box-shadow:0 2px 8px #19334b0b}.meta{color:#b9d0e4;font-size:13px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:18px}.kpi{background:#f0f5fa;padding:16px;border-radius:9px}.kpi strong{display:block;font-size:28px;color:#163f67}.kpi small{color:#52677b}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:11px;text-align:left;vertical-align:top;border-bottom:1px solid #dce5ed}th{background:#e9f0f7;color:#24486b}tr:last-child td{border-bottom:0}.scroll{overflow-x:auto}.tag{font-size:12px;background:#edf2f7;padding:3px 8px;border-radius:5px;white-space:nowrap}.warn{border-left:4px solid #bd8a37;padding:10px 15px;background:#fff8eb}.bar{height:9px;background:#e8eef4;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:#3978a7}li{margin:7px 0}footer{color:#607184;font-size:12px}nav a{color:#d0e5fa;margin-right:15px;display:inline-block} @media print{body{background:white}main{padding:0}section{box-shadow:none;break-inside:avoid}header{background:#142b45!important;print-color-adjust:exact}nav{display:none}} 
+
+[hidden]{display:none!important}body{overflow-wrap:anywhere}select{float:right;position:relative;z-index:1;margin:24px 24px 12px 12px;padding:8px 12px;border:1px solid #aec9dc;border-radius:8px;background:#fff;color:#142b45;font:inherit;cursor:pointer}h1{clear:both}nav a{margin-top:12px}.scroll table{min-width:680px}.tag{white-space:normal}
+@media(max-width:600px){main{padding:10px}header,section{padding:16px}select{margin:12px}h1{font-size:24px;padding-top:8px}.cards{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}.kpi strong{font-size:22px}}
+@media print{select,nav{display:none}section{break-inside:auto;padding:10px 0}.scroll{overflow:visible}.scroll table{min-width:0;font-size:10pt;table-layout:fixed}th,td{padding:5px}tr,.kpi,.warn{break-inside:avoid}h2,h3{break-after:avoid}thead{display:table-header-group}}
+</style></head><body><main>
+<select id="language" aria-label="语言 / Language / Idioma" autocomplete="off"><option value="zh-CN">简体中文</option><option value="en">English</option><option value="es-419">Español</option></select>
+<article lang="zh-CN">{{ZH}}</article>
+<article lang="en" hidden>{{EN}}</article>
+<article lang="es-419" hidden>{{ES}}</article>
+</main><script>
+const menu=document.getElementById('language');
+function showLanguage(){
+ const lang=menu.value;
+ const articles=[...document.querySelectorAll('article')];
+ const old=articles.find(a=>!a.hidden);
+ const section=old && [...old.querySelectorAll('section')].find(s=>'#'+s.id===location.hash);
+ const active=articles.find(a=>a.lang===lang);
+ articles.forEach(a=>a.hidden=a!==active);
+ document.documentElement.lang=lang;
+ document.title=active.querySelector('h1').textContent;
+ if(section && old!==active){
+  const target=active.querySelectorAll('section')[[...old.querySelectorAll('section')].indexOf(section)];
+  if(target)try{history.replaceState(null,'','#'+target.id)}catch(e){}
+ }
+}
+menu.addEventListener('change',showLanguage);showLanguage();
+</script></body></html>
