@@ -1,6 +1,6 @@
 # My Codex Skills
 
-6 个常用 AI 技能，覆盖需求澄清、方案讨论、通俗表达、任务交接和三语会议纪要。可一次安装全部，也可以只选需要的几项。
+7 个常用 AI 技能，覆盖需求澄清、方案讨论、通俗表达、任务交接、三语会议纪要和图表设计。可一次安装全部，也可以只选需要的几项。
 
 [技能清单](#catalog) · [统一安装](#all) · [使用示例](#check)
 
@@ -15,6 +15,7 @@
 | [grilling](https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling) | Matt Pocock | 通过逐轮追问，找出计划里还没想清楚的决定 | [MIT](https://github.com/mattpocock/skills/blob/main/LICENSE) |
 | [handoff](https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff) | Matt Pocock | 把当前对话压成交接文档，交给下一个会话继续做 | [MIT](https://github.com/mattpocock/skills/blob/main/LICENSE) |
 | [meeting-minutes](https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/meeting-minutes) | haroldsong-code | 将会议材料整理成离线 HTML，右上角切换中文、英语和西班牙语，打印当前语言 | 未单独声明 |
+| [diagram-design](https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design) | cathrynlavery | 把架构、流程、时序、数据等画成可品牌化的自包含 HTML/SVG/PNG 图表，支持 54 种图表类型与 draw.io/Mermaid 等格式导入 | [MIT](https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE) |
 
 <a id="all"></a>
 ## 统一安装
@@ -30,6 +31,7 @@
 4. grilling：https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling
 5. handoff：https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff
 6. meeting-minutes：https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/meeting-minutes
+7. diagram-design：https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design
 
 请使用当前应用支持的安装方式，保留每个技能的完整目录及随附资源。
 已有同名技能请跳过，不要覆盖。某一项失败时，继续安装其他项。
@@ -49,5 +51,6 @@
 | grilling | `$grilling 逐步追问这个上市计划中还没想清楚的决定。` |
 | handoff | `$handoff 整理当前进展、已定事项和下一步，方便新会话接手。` |
 | meeting-minutes | `$meeting-minutes 根据附件生成三语会议纪要，区分已批准事项和待确认的建议。` |
+| diagram-design | `$diagram-design 把这条业务链路画成架构图，输出 SVG 和 PNG。` |
 
 所有目录链接均跟随各自仓库的 `main` 分支。多台设备需要完全相同的版本时，请固定各来源的提交版本。
