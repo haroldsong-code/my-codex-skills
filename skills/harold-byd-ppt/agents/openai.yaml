@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harold BYD PPT"
+  short_description: "沿用年终总结和产品分析版式，制作带可编辑图表和 Excel 底表的工作汇报"
+  default_prompt: "用 $harold-byd-ppt 将这份材料做成给区域领导看的工作汇报。"

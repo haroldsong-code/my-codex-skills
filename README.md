@@ -1,6 +1,6 @@
 # My Codex Skills
 
-9 个常用 AI 技能，覆盖需求澄清、方案讨论、通俗表达、任务交接、三语会议纪要、图表设计、品牌设计规范和年度述职 PPT 优化。可一次安装全部，也可以只选需要的几项。
+10 个常用 AI 技能，覆盖需求澄清、方案讨论、通俗表达、任务交接、三语会议纪要、图表设计、品牌设计规范、年度述职 PPT 优化和汽车产品汇报。可一次安装全部，也可以只选需要的几项。
 
 [技能清单](#catalog) · [统一安装](#all) · [使用示例](#check)
 
@@ -18,6 +18,7 @@
 | [diagram-design](https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design) | cathrynlavery | 把架构、流程、时序、数据等画成可品牌化的自包含 HTML/SVG/PNG 图表，支持 54 种图表类型与 draw.io/Mermaid 等格式导入 | [MIT](https://github.com/cathrynlavery/diagram-design/blob/main/LICENSE) |
 | [ppt-year-end](https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/ppt-year-end) | haroldsong-code | 重构年度述职与高层汇报 PPT，优化业务主线、咨询风格版式和原生可编辑图表，逐页渲染验收 | 未单独声明 |
 | [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | VoltAgent | 134 个品牌网站的 DESIGN.md 设计规范合集，选一份放进项目即可让 AI 生成同风格 UI（约 50 份为 getdesign.md License 的 Pro 版） | [MIT](https://github.com/VoltAgent/awesome-design-md/blob/main/LICENSE) |
+| [harold-byd-ppt](https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/harold-byd-ppt) | haroldsong-code | 制作车型价格分析、市场调研和工作汇报，保留可编辑图表并核对配套 Excel | 未单独声明 |
 
 <a id="all"></a>
 ## 统一安装
@@ -36,6 +37,7 @@
 7. diagram-design：https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design
 8. ppt-year-end：https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/ppt-year-end
 9. awesome-design-md：https://github.com/VoltAgent/awesome-design-md
+10. harold-byd-ppt：https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/harold-byd-ppt
 
 请使用当前应用支持的安装方式，保留每个技能的完整目录及随附资源。
 已有同名技能请跳过，不要覆盖。某一项失败时，继续安装其他项。
@@ -58,5 +60,6 @@
 | diagram-design | `$diagram-design 把这条业务链路画成架构图，输出 SVG 和 PNG。` |
 | ppt-year-end | `$ppt-year-end 优化这份年度述职 PPT，突出业务价值、关键取舍和下一阶段计划，保留可编辑格式并逐页验收。` |
 | awesome-design-md | `$awesome-design-md 参照 Stripe 的 DESIGN.md 给这个项目定一套设计规范，生成落地页。` |
+| harold-byd-ppt | `$harold-byd-ppt 根据附件制作车型价格和配置对比，左侧放气泡图，右侧放配置表，并附上 Excel。` |
 
 所有目录链接均跟随各自仓库的 `main` 分支。多台设备需要完全相同的版本时，请固定各来源的提交版本。
