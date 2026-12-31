@@ -194,6 +194,8 @@ if __name__=="__main__":
         if not all(re.fullmatch(r"[1-9]\d*:[1-9]\d*",v) for v in args.diagrams):
             ap.error("图示请用 页码:数量")
         diagrams=dict(tuple(map(int,v.split(":"))) for v in args.diagrams)
+        if len(diagrams) != len(args.diagrams):
+            ap.error("每页只可指定一次图示数量，请合并同页数量")
         pages,count,issues=audit(args.pptx,args.xlsx,diagrams)
     except Exception as exc:
         ap.exit(2,"无法完成核验 "+str(exc)+"\n")

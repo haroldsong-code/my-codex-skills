@@ -1,6 +1,6 @@
 # My Codex Skills
 
-10 个常用 AI 技能，覆盖需求澄清、方案讨论、通俗表达、任务交接、三语会议纪要、图表设计、品牌设计规范、年度述职 PPT 优化和汽车产品汇报。可一次安装全部，也可以只选需要的几项。
+9 个技能和 1 个设计参考库，覆盖需求澄清、方案讨论、通俗表达、任务交接、三语会议纪要、图表设计、品牌设计规范、年度述职 PPT 优化和汽车产品汇报。按任务选用，清单不代表当前环境已安装。
 
 [技能清单](#catalog) · [统一安装](#all) · [使用示例](#check)
 
@@ -23,6 +23,10 @@
 <a id="all"></a>
 ## 统一安装
 
+优先选择一种提问方式。`grilling` 会一次提出多道独立问题，已使用逐题访谈的环境可跳过。`in-your-own-words` 只在需要复述时使用。`handoff` 用于换会话，`bro` 用于简化上次回答，`reframe` 用于重述问题。
+
+年度述职结构评审用 `ppt-year-end`，车型分析、指定个人模板或要求配套 Excel 用 `harold-byd-ppt`。混合场景沿用一套版式。独立绘图再选 `diagram-design`。`awesome-design-md` 是参考库，先核实单份材料的许可。
+
 将下方整段复制到 Codex、WorkBuddy 等支持从 GitHub 安装技能的应用对话框。按需安装时，只保留想要的技能链接。每行链接都指向对应的完整技能目录。
 
 ```text
@@ -36,8 +40,7 @@
 6. meeting-minutes：https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/meeting-minutes
 7. diagram-design：https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design
 8. ppt-year-end：https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/ppt-year-end
-9. awesome-design-md：https://github.com/VoltAgent/awesome-design-md
-10. harold-byd-ppt：https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/harold-byd-ppt
+9. harold-byd-ppt：https://github.com/haroldsong-code/my-codex-skills/tree/main/skills/harold-byd-ppt
 
 请使用当前应用支持的安装方式，保留每个技能的完整目录及随附资源。
 已有同名技能请跳过，不要覆盖。某一项失败时，继续安装其他项。
@@ -59,7 +62,7 @@
 | meeting-minutes | `$meeting-minutes 根据附件生成三语会议纪要，区分已批准事项和待确认的建议。` |
 | diagram-design | `$diagram-design 把这条业务链路画成架构图，输出 SVG 和 PNG。` |
 | ppt-year-end | `$ppt-year-end 优化这份年度述职 PPT，突出业务价值、关键取舍和下一阶段计划，保留可编辑格式并逐页验收。` |
-| awesome-design-md | `$awesome-design-md 参照 Stripe 的 DESIGN.md 给这个项目定一套设计规范，生成落地页。` |
+| awesome-design-md | `参照已获授权的 DESIGN.md 给这个项目定一套设计规范，生成落地页。` |
 | harold-byd-ppt | `$harold-byd-ppt 根据附件制作车型价格和配置对比，左侧放气泡图，右侧放配置表，并附上 Excel。` |
 
 所有目录链接均跟随各自仓库的 `main` 分支。多台设备需要完全相同的版本时，请固定各来源的提交版本。
