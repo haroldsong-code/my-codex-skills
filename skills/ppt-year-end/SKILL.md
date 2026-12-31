@@ -1,20 +1,16 @@
 ---
 name: ppt-year-end
 description: >-
-  Review, restructure, rewrite, and redesign annual/quarterly work summary and
-  executive reporting PPTs (especially decks presented to +2/+3 leadership).
-  Applies business-line framing, plain non-jargon business language, flat
-  sharp-corner consulting-style layout, clean native visuals, and mandatory
-  page-by-page rendered QA. Use whenever the user asks to review, optimize,
-  beautify, or rebuild a year-end summary, performance review, or management
-  report presentation.
+  评审或重构年度、季度述职与工作复盘的叙事结构，聚焦关键取舍和业务结果。指定个人模板、车型分析或要求配套 Excel 的任务优先使用 harold-byd-ppt（如可用）。
 ---
 
 # PPT-year-end：年度总结与高层汇报 PPT 优化规范
 
-用于评审、重构、润色和重做面向中高层领导（如 +2 / +3）的工作总结、述职、复盘与规划类 PPT。所有输出默认保留原稿不覆盖，生成全新版本的可编辑 `.pptx`（兼容 WPS 与 PowerPoint）。
+用于评审、重构、润色和重做面向中高层领导（如 +2 / +3）的工作总结、述职、复盘与规划类 PPT。只要文字建议时不生成文件。明确要求改稿时，保留原稿不覆盖，生成全新版本的可编辑 `.pptx`（兼容 WPS 与 PowerPoint）。
 
 ---
+
+混合任务只借用本规范的叙事建议。用户指定的版式、时间轴、末页及文件范围优先于下文默认要求。英文使用英式拼写，专名照录。
 
 ## 1. 开工对齐
 
@@ -38,8 +34,8 @@ description: >-
 3. **删除重复时间轴与“伪 KPI”**
    - 同一条进度/月份条不要在总览页、详情页右上角和结尾页重复出现；各内容页右上角只保留一个轻量时段/分类标签。
    - 非硬数字的阶段词或标签（如“会前 / 会中”“左 / 右”）不要放大冒充核心 KPI 指标。
-4. **结尾必须向前看**
-   - 总结、复盘类 PPT 末尾补 1 页 **下阶段重点工作与试点计划 + 所需跨部门协同支持**（3–4 列务实计划卡片 + 底部协同诉求条 + 致谢），避免停在回顾过去。
+4. **按汇报范围安排结尾**
+   - 有明确计划依据且汇报范围包含下一阶段时，末尾可补 1 页 **下阶段重点工作与试点计划 + 所需跨部门协同支持**（3–4 列务实计划卡片 + 底部协同诉求条 + 致谢），避免停在回顾过去。
 
 ---
 
